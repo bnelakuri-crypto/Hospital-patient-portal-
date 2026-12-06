@@ -1,0 +1,26 @@
+HospitalPatientPortal/
+│
+├── Controllers/
+│   ├── HomeController.cs
+│   ├── PatientController.cs
+│   └── AppointmentController.cs
+│
+├── Models/
+│   ├── Patient.cs
+│   └── Appointment.cs
+│
+├── Views/
+│   ├── Home/
+│   │   └── Index.cshtml
+│   ├── Patient/
+│   │   ├── Register.cshtml
+│   │   └── Details.cshtml
+│   └── Appointment/
+│       └── Book.cshtml
+│
+├── wwwroot/
+│   └── css/
+│       └── style.css
+│
+├── Program.cs
+└── HospitalPatientPortal.csproj
